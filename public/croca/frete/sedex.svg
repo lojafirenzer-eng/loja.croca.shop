@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 56" role="img" aria-label="SEDEX Correios">
+  <rect width="180" height="56" rx="10" fill="#FFD400"/>
+  <rect x="1" y="1" width="178" height="54" rx="9" fill="none" stroke="#E6BE00" stroke-width="1.5"/>
+  <!-- Speed motion bars -->
+  <g fill="#00416B">
+    <polygon points="14,17 31,17 28,21 11,21"/>
+    <polygon points="10,25 27,25 24,29 7,29"/>
+    <polygon points="15,33 25,33 22,37 12,37"/>
+  </g>
+  <!-- Bold italic SEDEX logotype -->
+  <text x="34" y="36" fill="#00416B" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" font-style="italic" letter-spacing="0.4">SEDEX</text>
+  <!-- Small Correios tag -->
+  <text x="129" y="47" fill="#00416B" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.2">Correios</text>
+</svg>
